@@ -97,10 +97,10 @@ export default function Footer() {
                 <a target='_blank' href="https://maps.app.goo.gl/Kp5r6WprytYoe1Sy9">Dipemsa Tienda Texcoco</a> 
               </li>
               <li>
-                <a target='_blank' href="https://share.google/NPm9egGqmFneaeXXk">Dipemsa CEDIS Pachuca</a> 
+                <a target='_blank' href="https://maps.app.goo.gl/pv6NdGqx89FCTmtC6">Dipemsa CEDIS Pachuca</a> 
               </li>
               <li>
-                <a target='_blank' href="https://g.co/kgs/eUHZMV">Dipemsa CEDIS Edo. Mex</a> 
+                <a target='_blank' href="https://maps.app.goo.gl/hqwyFrr6eybXEPdg7">Dipemsa CEDIS Edo. Mex</a> 
               </li>
             </ul>
 
