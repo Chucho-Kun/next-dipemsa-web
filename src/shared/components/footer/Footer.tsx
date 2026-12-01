@@ -90,9 +90,9 @@ export default function Footer() {
           <div className="lg:col-span-3">
             <h3 className="font-bold text-lg mb-4">SUCURSALES</h3>
             <ul className="space-y-2.5 text-sm">
-              <li>
+              {/* <li>
                 <a target='_blank' href="https://maps.app.goo.gl/aqPXQ5Sps8bKK4cH9">Dipemsa Tienda Ecatepec</a> 
-              </li>
+              </li> */}
               <li>
                 <a target='_blank' href="https://maps.app.goo.gl/Kp5r6WprytYoe1Sy9">Dipemsa Tienda Texcoco</a> 
               </li>
@@ -100,7 +100,7 @@ export default function Footer() {
                 <a target='_blank' href="https://share.google/NPm9egGqmFneaeXXk">Dipemsa CEDIS Pachuca</a> 
               </li>
               <li>
-                <a target='_blank' href="https://g.co/kgs/eUHZMV">Dipemsa CEDIS</a> 
+                <a target='_blank' href="https://g.co/kgs/eUHZMV">Dipemsa CEDIS Edo. Mex</a> 
               </li>
             </ul>
 
